@@ -1,6 +1,6 @@
 <!-- Generated from readme/README_zh_Hans.md by AceDataCloud/Index plans/plugin-readme-audit/render_channel_readmes.py. -->
 
-# Codex 的 GPT Image by Ace Data Cloud
+# Codex 的 GPT Image
 
 通过 Ace Data Cloud 在 Codex 使用GPT Image 图片生成与编辑。这是独立服务插件，复用现有托管 MCP；不冒充服务品牌或 OpenAI 官方插件。
 
@@ -8,16 +8,16 @@
 
 ## 1. 安装
 
-目标是在 Codex 官方插件目录搜索 **GPT Image**，选择 **GPT Image by Ace Data Cloud** 并安装。当前官方尚未收录；第三方正式版本安装与官方上线分开。
+目标是在 Codex 官方插件目录搜索 **GPT Image**，选择 **GPT Image** 并安装。当前官方尚未收录；第三方正式版本安装与官方上线分开。
 
 安装已发布的第三方版本时，用 Codex 0.163.0 或更高版本执行：
 
 ```bash
-codex plugin marketplace add AceDataCloud/GPTImageCodex --ref v0.1.0
+codex plugin marketplace add AceDataCloud/GPTImageCodex --ref v0.1.1
 codex plugin add gpt-image@acedatacloud-gpt-image --json
 ```
 
-该命令固定到 `v0.1.0`，加入的是该服务的第三方目录；安装后仅启用GPT Image。在原生插件界面选择刚加入的目录，按服务名搜索并核对发布者 Ace Data Cloud；本轮没有界面实拍验收。
+该命令固定到 `v0.1.1`，加入的是该服务的第三方目录；安装后仅启用GPT Image。在原生插件界面选择刚加入的目录，按服务名搜索并核对发布者 Ace Data Cloud；本轮没有界面实拍验收。
 
 ## 2. 获取与配置 API Token
 
