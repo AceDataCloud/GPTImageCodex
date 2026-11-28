@@ -1,7 +1,7 @@
 {
   "name": "acedatacloud-gpt-image",
   "interface": {
-    "displayName": "GPT Image by Ace Data Cloud"
+    "displayName": "GPT Image"
   },
   "plugins": [
     {

@@ -3,7 +3,7 @@ name: gpt-image
 description: Use GPT Image through Ace Data Cloud for GPT Image generation and image editing, or retrieve an existing GPT Image task. This is an independent service plugin, not a general chat model provider.
 ---
 
-# GPT Image by Ace Data Cloud
+# GPT Image
 
 Use the plugin's `gpt-image` MCP tools. Do not fall back to another provider/model or silently submit a second request.
 

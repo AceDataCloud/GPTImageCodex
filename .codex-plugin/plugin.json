@@ -1,6 +1,6 @@
 {
   "name": "gpt-image",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Use GPT Image for GPT Image generation and image editing through Ace Data Cloud. Install this independent Codex plugin, use your own API key, and retrieve the same task until it finishes.",
   "author": {
     "name": "Ace Data Cloud",
@@ -20,7 +20,7 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "GPT Image by Ace Data Cloud",
+    "displayName": "GPT Image",
     "shortDescription": "GPT Image tools with your Ace API key",
     "longDescription": "Use GPT Image for GPT Image generation and image editing through Ace Data Cloud. Install this independent Codex plugin, use your own API key, and retrieve the same task until it finishes. This integration is provided by Ace Data Cloud and is not an official plugin from the service brand. Media API calls may incur charges.",
     "developerName": "Ace Data Cloud",
