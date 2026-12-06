@@ -1,5 +1,7 @@
 # GPT Image for Codex
 
+> **Current GPT Image plugin for ChatGPT and Codex.** Ace Data Cloud now maintains the OAuth-connected plugin in OpenAIMCP. Download its portable ZIP from the service release. Users of this legacy Codex marketplace can install the replacement separately and connect their Ace account. The tagged versions retain the original Skill and token-based setup. [Current release](https://github.com/AceDataCloud/OpenAIMCP/releases/tag/openai-ace-gpt-image-2026.1207.0) · [Download plugin ZIP](https://github.com/AceDataCloud/OpenAIMCP/releases/download/openai-ace-gpt-image-2026.1207.0/ace-gpt-image-2026.1207.0.zip) · [Service plugin guide](https://github.com/AceDataCloud/OpenAIMCP/tree/main/openai)
+
 Gpt image generation and image editing in Codex, provided by **Ace Data Cloud**. This independent plugin reuses the [existing GPT Image MCP](https://github.com/AceDataCloud/MCPs/tree/main/openai); it does not duplicate the server or change its billing. It is not published or endorsed by the service brand or by OpenAI.
 
 [简体中文](readme/README_zh_Hans.md) · [Current API pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=gptimagecodex_readme_pricing) · [Register / sign in](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=gptimagecodex_readme_register)
